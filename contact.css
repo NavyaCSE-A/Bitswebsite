@@ -1,0 +1,43 @@
+body{
+    background-image: url(pen1.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+form{
+    border: solid 1px rgba(255, 255, 255, 0.796) hidden;
+    width: 500px;
+    color:white;
+    padding-left: 10px;
+    margin-left: 370px;
+}
+h1{
+    color:rgba(255, 255, 255, 0.886)
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+}
+label{
+    color: rgba(255, 255, 255, 0.962);
+    font-size: 22px;
+    font-weight: bold;
+}
+input{
+    height: 26px;
+    width: 300px;
+    border-radius: 20px;
+}
+textarea{
+    width: 350px;
+}
+button{
+    height: 50px;
+    width: 150px;
+    background-color: beige;
+    font-size: 22px;
+    color: rgba(0, 0, 0, 0.825);
+    font-weight: bold;
+    border-radius: 20px;
+}
+button:hover{
+    background-color: rgb(15, 227, 15);
+}
